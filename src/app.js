@@ -11,3 +11,9 @@ function goodbye(name) {
 }
 
 console.log(goodbye('DevOps'));
+
+function goodbye(name) {
+  return `Goodbye, ${name}! See you later.`;
+}
+
+console.log(goodbye('DevOps'));
