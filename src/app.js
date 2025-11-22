@@ -1,6 +1,10 @@
 // Simple greeting application
 function greet(name) {
+<<<<<<< HEAD
   return `Hi, ${name}!`;
+=======
+  return `Hey, ${name}!`;
+>>>>>>> feature/change-greeting
 }
 
 console.log(greet('DevOps'));
