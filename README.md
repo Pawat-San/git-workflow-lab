@@ -11,5 +11,3 @@ A hands-on project to learn Git fundamentals.
 
 Clone this repository and explore!
 EOF
-
-## Version 1.0.0
